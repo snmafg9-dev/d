@@ -1,7 +1,6 @@
-
 services:
   - type: worker
-    name: series-citizen-ultimate
+    name: series-citizen
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
